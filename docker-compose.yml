@@ -1,0 +1,12 @@
+services:
+  corecache-proxy:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: corecache-http-proxy
+    ports:
+      - "${PROXY_PORT:-7001}:7001"
+    environment:
+      PROXY_PORT: 7001
+      JAVA_OPTS: "-Xms64m -Xmx256m"
+    restart: unless-stopped
