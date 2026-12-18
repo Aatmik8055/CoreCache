@@ -1,6 +1,8 @@
-# Compiled Java class files
+# Compiled Java class files & build output
 *.class
 bin/
+target/
+out/
 
 # IDE Metadata
 .project
